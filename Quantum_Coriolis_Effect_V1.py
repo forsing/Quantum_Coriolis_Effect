@@ -62,9 +62,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -3185,17 +3185,17 @@ Qiskit Quantum Memory | Exact Density Normalization
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54844591
 TEST       | NLL 16.54932408
-NEXT       | 05 13 14 19 20 22 23
+NEXT       | 05 x 14 y 20 z 23
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.54957238
 TEST       | NLL 16.55972617
-NEXT       | 01 03 04 05 07 12 13
+NEXT       | 01 x 04 y 07 z 13
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.54764372
 TEST       | NLL 16.55484256
-NEXT       | 01 03 04 11 13 14 15
+NEXT       | 01 x 04 y 13 z 15
 
 ==================================================================
 """
